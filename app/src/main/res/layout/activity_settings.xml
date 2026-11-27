@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            style="@style/Label"
+            android:layout_marginTop="0dp"
+            android:text="@string/settings_title"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView style="@style/Label" android:text="@string/label_name" />
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/default_name"
+            android:inputType="textCapWords"
+            android:textSize="20sp" />
+
+        <TextView style="@style/Label" android:text="@string/label_number" />
+        <EditText
+            android:id="@+id/etNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="12345678"
+            android:inputType="phone"
+            android:textSize="20sp" />
+
+        <Switch
+            android:id="@+id/swAutoAnswer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/label_auto_answer"
+            android:textSize="18sp" />
+
+        <TextView style="@style/Label" android:text="@string/label_extra" />
+        <EditText
+            android:id="@+id/etExtra"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top"
+            android:hint="@string/hint_extra"
+            android:inputType="textMultiLine|textCapWords"
+            android:minLines="3"
+            android:textSize="20sp" />
+
+        <TextView style="@style/Label" android:text="@string/label_delay" />
+        <EditText
+            android:id="@+id/etDelay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="8"
+            android:inputType="number"
+            android:textSize="20sp" />
+
+        <Switch
+            android:id="@+id/swSpeaker"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/label_speaker"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/tvRoleStatus"
+            style="@style/Label"
+            android:layout_marginTop="28dp"
+            android:textSize="17sp" />
+
+        <Button
+            android:id="@+id/btnRole"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/make_default"
+            android:textAllCaps="false"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btnSave"
+            style="@style/BigButton"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/btn_green"
+            android:text="@string/save"
+            android:textSize="28sp" />
+
+    </LinearLayout>
+</ScrollView>

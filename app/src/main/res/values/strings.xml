@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App and launcher -->
+    <string name="app_name">Call Mom</string>
+    <string name="direct_call_name">Call Mom now</string>
+    <string name="widget_description">Big button that calls Mom with one tap</string>
+    <string name="default_name">Mom</string>
+    <string name="phone">Phone</string>
+
+    <!-- Main screen -->
+    <string name="call_button">Call\n%1$s</string>
+    <string name="setup_button">Tap here to\nset up the app</string>
+    <string name="not_default_warning">The app is not the default phone app yet – auto-answer won\'t work. Tap here.</string>
+    <string name="settings_hint">Settings (press and hold here)</string>
+    <string name="no_call_permission">The app isn\'t allowed to make calls – grant permission in settings</string>
+
+    <!-- Call screen -->
+    <string name="answer">Answer</string>
+    <string name="hang_up">Hang up</string>
+    <string name="keep_holding">Keep holding…</string>
+    <string name="speaker_on">Speaker: ON</string>
+    <string name="speaker_off">Speaker: OFF</string>
+    <string name="unknown_number">Unknown number</string>
+    <string name="status_ringing">Ringing…</string>
+    <string name="status_ringing_auto">Ringing… answering automatically</string>
+    <string name="status_dialing">Calling…</string>
+    <string name="status_connected">Connected  %1$s</string>
+    <string name="status_on_hold">On hold</string>
+    <string name="status_ended">Call ended</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="label_name">Button name (the person the button calls)</string>
+    <string name="label_number">Phone number</string>
+    <string name="label_auto_answer">Answer automatically when Mom (or the numbers below) calls</string>
+    <string name="label_extra">Other numbers to answer automatically\n(one per line, name first if you like)</string>
+    <string name="hint_extra">John 12345678\nSister 87654321</string>
+    <string name="label_delay">Seconds before answering</string>
+    <string name="label_speaker">Always use speaker on calls</string>
+    <string name="make_default">Make default phone app</string>
+    <string name="change_default">Change default phone app</string>
+    <string name="role_ok">✅ The app is the default phone app. Auto-answer and speaker work.</string>
+    <string name="role_missing">⚠️ The app is NOT the default phone app yet. Without it, it can\'t answer calls automatically.</string>
+    <string name="save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="enter_number">Enter a phone number</string>
+    <string name="pick_default_toast">Choose \"Call Mom\" as the phone app</string>
+</resources>

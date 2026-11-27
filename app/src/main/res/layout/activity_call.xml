@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="16dp"
+        android:textColor="@color/black"
+        android:textSize="40sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="4dp"
+        android:paddingBottom="16dp"
+        android:textColor="@color/grey_dark"
+        android:textSize="24sp" />
+
+    <Button
+        android:id="@+id/btnAnswer"
+        style="@style/BigButton"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="12dp"
+        android:layout_weight="1"
+        android:background="@drawable/btn_green"
+        android:text="@string/answer"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btnSpeaker"
+        style="@style/BigButton"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="12dp"
+        android:layout_weight="0.6"
+        android:background="@drawable/btn_grey"
+        android:text="@string/speaker_on"
+        android:textSize="26sp" />
+
+    <Button
+        android:id="@+id/btnHangUp"
+        style="@style/BigButton"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/btn_red"
+        android:text="@string/hang_up" />
+
+</LinearLayout>
